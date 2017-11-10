@@ -2,7 +2,7 @@
 
 ## YConf Concepts
 
-The Yconf concepts are the same of YCB (Yahoo! Configuration Bundles), this section only gives a high-level description of what are those concepts, so if you are not familiar with these, please consult the [YCB Documentation](http://twiki.corp.yahoo.com/view/Intlservarch/IntlArchConfigurationProposal).
+The Yconf concepts are the same of YCB (Yahoo! Configuration Bundles).
 
 A multi-dimensional configuration system is one that allows one to specify a "master" configuration (which are just a free structure, like JSON), and then "deltas" that modify this master structure depending on the "context". The context is a map (of keys to values) that defines a particular viewpoint of the user. Each "key" of this map is called "dimension" (examples of dimensions are "language", "environment" or "device"; examples of values for "environment" are "dev" or "prod").
 
